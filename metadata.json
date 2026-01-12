@@ -1,0 +1,7 @@
+{
+  "name": "Electron Pro Store",
+  "description": "A professional, highly customizable e-commerce platform for physical products with Cash on Delivery (COD) support and a dynamic admin customizer.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
